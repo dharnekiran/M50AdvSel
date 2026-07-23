@@ -1,0 +1,18 @@
+package Demo;
+
+import org.testng.annotations.Test;
+
+public class DemoTest {
+
+	@Test(groups = "smoke")
+	public void movieTest()
+	{
+		String Mve = "Fire and Ice";
+		System.out.println("Avatar");
+		System.out.println(Mve);
+	}
+		
+	
+	
+	
+}
